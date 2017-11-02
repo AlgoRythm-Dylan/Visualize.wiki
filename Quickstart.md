@@ -21,7 +21,7 @@ You will notice that this won't do anything. You need to add a renderer. A rende
     var simpleRenderer = new MusicVisualizer.SimpleBarRenderer();
     visualizer.renderer = simpleRenderer;
 
-Now you have a visualizer, congradulations. Still, nothing is happening because you _aren't asking it to render_. You only need to execute one command on a loop (however you wish to set up the loop). I will use `requestAnimationFrame` to set up a loop.
+Now you have a visualizer, congratulations. Still, nothing is happening because you _aren't asking it to render_. You only need to execute one command on a loop (however you wish to set up the loop). I will use `requestAnimationFrame` to set up a loop.
 
     function renderVisualizer(){
         visualizer.render();
